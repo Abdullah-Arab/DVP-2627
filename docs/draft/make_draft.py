@@ -15,7 +15,6 @@ def slide(section, body, kicker=""):
 
 slide("Cover", f"""
 <div class="cover">
-  <div class="tag">Data Visualization 2026/27 · Project work · <b>DRAFT</b></div>
   <h1>{esc(TITLE)}</h1>
   <p class="sub">{esc(SUB)}</p>
   <div class="coverimg">{TODO} Cover image: one of the project charts</div>
