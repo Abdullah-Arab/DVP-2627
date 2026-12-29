@@ -1,0 +1,13 @@
+# personal location data: NEVER commit
+1-raw-data/private/
+*.json.bak
+Timeline*.json
+Records.json
+Semantic*/
+location-history*/
+# python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.env
+.DS_Store
